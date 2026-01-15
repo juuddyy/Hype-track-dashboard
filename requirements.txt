@@ -1,0 +1,8 @@
+ipykernel
+mcp>=1.0.0
+pandas
+gspread
+oauth2client
+snscrape
+plotly
+jupyter
